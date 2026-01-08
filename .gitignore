@@ -17,6 +17,7 @@
 *.ogg
 *.docx
 *.zip
+*.rar
 /media/
 .DS_Store
 Thumbs.db
