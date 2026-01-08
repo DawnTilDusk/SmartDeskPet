@@ -16,6 +16,7 @@
 *.aac
 *.ogg
 *.docx
+*.zip
 /media/
 .DS_Store
 Thumbs.db
